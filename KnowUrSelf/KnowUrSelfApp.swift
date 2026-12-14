@@ -2,10 +2,11 @@
 //  KnowUrSelfApp.swift
 //  KnowUrSelf
 //
-//  Created by Julia on 12/9/25.
+//  Created by Julia on 11/29/25.
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct KnowUrSelfApp: App {
@@ -13,5 +14,6 @@ struct KnowUrSelfApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: SavedQuizResult.self)
     }
 }
